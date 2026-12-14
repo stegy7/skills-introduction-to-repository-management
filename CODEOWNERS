@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @stegy7
+/src/backend/database.py      @stegy7
+/src/backend/routers/auth.py  @stegy7
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @stegy7
